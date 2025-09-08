@@ -1,0 +1,53 @@
+<div class="left1"></div>
+<div class="left2"></div>
+<div class="left3"></div>
+<div class="right1"></div>
+<div class="right2"></div>
+<div class="right3"></div>
+
+
+
+<style>
+  body{
+    background:#FAE29E;
+    position:relative;
+  }
+  div {
+    position:absolute;
+    width: 30px;
+    height: 100px;
+    background: #4A9A86;
+  }
+  .left1{
+    top:152;
+    left:52;
+  }
+  .left2{
+    top:122;
+    left:82;
+  }
+  .left3{
+    top:92;
+    left:112;
+  }
+  .right1{
+    top:92;
+    left:242;
+  }
+  .right2{
+    top:62;
+    left:272;
+  }
+  .right3{
+    top:32;
+    left:302;
+  }
+</style>
+
+<!-- OBJECTIVE -->
+<!-- Write HTML/CSS in this editor and replicate the given target image in the least code possible. What you write here, renders as it is -->
+
+<!-- SCORING -->
+<!-- The score is calculated based on the number of characters you use (this comment included :P) and how close you replicate the image. Read the FAQS (https://cssbattle.dev/faqs) for more info. -->
+
+<!-- IMPORTANT: remove the comments before submitting -->
